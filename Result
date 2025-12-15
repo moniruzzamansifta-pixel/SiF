@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Information Page</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to the top to prevent page content from being vertically centered if it's short */
+    min-height: 100vh; /* Ensure it takes full viewport height */
+  }
+  .container {
+    max-width: 800px;
+    width: 90%; /* Make it slightly responsive */
+    margin: 40px auto; /* Add more margin top/bottom */
+    background: #fff;
+    padding: 30px 40px; /* Slightly more horizontal padding */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Softer, larger shadow */
+    box-sizing: border-box; /* Include padding in width */
+  }
+  h1 {
+    text-align: center;
+    color: #0056b3;
+    margin-bottom: 30px;
+    font-size: 2em; /* Larger title */
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+  }
+  h2, h3 {
+    color: #0056b3;
+    margin-top: 25px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+  }
+  p {
+    margin-bottom: 8px; /* Consistent spacing for paragraphs */
+    display: flex;
+  }
+  .section-title {
+    font-weight: bold;
+    min-width: 120px; /* Give titles a fixed width for alignment */
+    margin-right: 10px; /* Space between title and content */
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.95em; /* Slightly smaller table text */
+  }
+  th, td {
+    border: 1px solid #ddd;
+    padding: 10px 12px; /* More padding in table cells */
+    text-align: left;
+  }
+  th {
+    background-color: #e9e9e9;
+    font-weight: bold;
+    color: #555;
+  }
+  tbody tr:nth-child(odd) {
+    background-color: #f9f9f9; /* Zebra striping for readability */
+  }
+  tfoot td {
+    font-weight: bold;
+    background-color: #e9e9e9;
+  }
+  tfoot td:first-child {
+    text-align: right;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>ব্যক্তিগত ও শিক্ষাগত তথ্য</h1>
+
+  <h2>ব্যক্তিগত বিবরণ</h2>
+  <p><span class="section-title">নাম:</span> মো: মনিরুজ্জামান সিফাত</p>
+  <p><span class="section-title">জন্ম তারিখ:</span> ২০-০৮-২০০৭</p>
+  <p><span class="section-title">পিতা:</span> মো: আনারুল হক</p>
+
+  <h2>শিক্ষাপ্রতিষ্ঠান</h2>
+  <p><span class="section-title">মাদরাসা:</span> মুহিতুস সুন্নাহ জামিয়া সিদ্দিকিয়া ইসলামিয়া, মধ্য ধর্মগঞ্জ, ফতুল্লা, নারায়ণগঞ্জ, ১/৫৯৮</p>
+  <p><span class="section-title">মারকায:</span> জামিয়া কুরআনিয়া ইমদাদিয়া, আলীগঞ্জ, ফতুল্লা, নারায়ণগঞ্জ, ১/৬৮৪</p>
+
+  <h2>ফলাফল</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ক্রমিক নং</th>
+        <th>বিষয়</th>
+        <th>প্রাপ্ত নম্বর</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>১</td>
+        <td>মুখতাসার</td>
+        <td>৮০</td>
+      </tr>
+      <tr>
+        <td>২</td>
+        <td>নূরুল আনওয়ার</td>
+        <td>৬২</td>
+      </tr>
+      <tr>
+        <td>৩</td>
+        <td>মাকামাত</td>
+        <td>৬৪</td>
+      </tr>
+      <tr>
+        <td>৪</td>
+        <td>তরজমা</td>
+        <td>৫৮</td>
+      </tr>
+      <tr>
+        <td>৫</td>
+        <td>শরহে বেকায়া</td>
+        <td>৬৮</td>
+      </tr>
+      <tr>
+        <td>৬</td>
+        <td>সিরাজি</td>
+        <td>৫৮</td>
+      </tr>
+      <tr>
+        <td>৭</td>
+        <td>ইনশা</td>
+        <td>৭০</td>
+      </tr>
+      <tr>
+        <td>৮</td>
+        <td>প্রেস</td>
+        <td>০</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="2" style="text-align: right;"><strong>মোট প্রাপ্ত নম্বর</strong></td>
+        <td><strong>৪৮৬</strong></td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align: right;"><strong>প্রাপ্ত বিভাগ</strong></td>
+        <td><strong>জায়িদ জিদ্দান</strong></td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align: right;"><strong>মেধা স্থান</strong></td>
+        <td><strong>০</strong></td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
+
+</body>
+</html>
